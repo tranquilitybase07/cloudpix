@@ -1,0 +1,54 @@
+# Node modules
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.cache/
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.idea/
+.vscode/
+*.swp
+
+# TypeScript build info
+*.tsbuildinfo
+
+# AWS & credentials
+.aws/
+*.pem
+
+# Docker
+**/Dockerfile*
+.dockerignore
+
+# Local data
+tmp/
+temp/
+*.local
+
+# S3 sync cache
+.aws-sam/
+
+# Misc
+coverage/

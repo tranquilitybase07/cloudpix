@@ -1,0 +1,17 @@
+{
+  "name": "cloudpix",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:api": "pnpm --filter cloudpix-api dev",
+    "dev:web": "pnpm --filter web dev",
+    "dev": "concurrently \"pnpm --filter cloudpix-api dev\" \"pnpm --filter web dev\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
